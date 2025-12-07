@@ -1,0 +1,7 @@
+{
+  "name": "CabConnect - Smart Allocation System",
+  "description": "A full-stack capable cab allocation system with live tracking, intelligent grouping algorithms, and admin management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
